@@ -5,11 +5,12 @@ import {
   ColorModeProvider,
   type ColorModeProviderProps,
 } from "./color-mode"
+import theme from "@/theme"
 
 export function Provider(props: ColorModeProviderProps) {
   return (
-    <ChakraProvider value={defaultSystem}>
-      <ColorModeProvider {...props} />
+    <ChakraProvider value={theme}>
+      <ColorModeProvider defaultTheme="light" {...props} />
     </ChakraProvider>
   )
 }

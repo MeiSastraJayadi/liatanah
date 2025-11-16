@@ -1,4 +1,10 @@
 {
+  "Navbar": {
+    "home": "Home",
+    "list": "Land Listings",
+    "blog": "Blogs",
+    "about": "About"
+  },
   "HomePage": {
     "title": "Hello World"
   }

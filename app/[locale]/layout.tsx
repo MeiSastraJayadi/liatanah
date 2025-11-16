@@ -3,6 +3,7 @@ import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import { setRequestLocale } from 'next-intl/server';
 import { Provider } from '@/components/ui/provider'; 
+import Navbar from '@/components/widgets/navbar';
 
 type Props = {
   children: React.ReactNode;
@@ -20,9 +21,10 @@ export default async function LocaleLayout({children, params}: Props) {
 
   return (
     <html suppressHydrationWarning>
-        <body>
+        <body suppressHydrationWarning>
             <NextIntlClientProvider>
                 <Provider>
+                    <Navbar locale={locale}/>
                     {children}
                 </Provider>
             </NextIntlClientProvider>
