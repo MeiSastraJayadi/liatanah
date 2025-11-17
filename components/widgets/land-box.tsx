@@ -13,19 +13,19 @@ const LandBox = ( { imageSrc, title, href, location, width } : LandBoxProps ) =>
     return ( 
         <LinkBox as={"article"} maxW="md" p="5" borderColor={"border"} borderWidth="2px" rounded="md">
             <Image src={imageSrc} marginBottom={2}/>
-            <Heading fontSize={"lg"} marginBottom={1}>
+            <Heading color={"brand"} fontSize={"lg"} marginBottom={1}>
                 <LinkOverlay href={href}>
                     {title}
                 </LinkOverlay>
             </Heading>
-            <HStack>
-                <LuMapPin/>
+            <HStack color={"brand"}>
+                <LuMapPin color="brand"/>
                 <Text fontSize={"md"} color={"brand"}>
                     {location}
                 </Text> 
             </HStack>
-            <HStack>
-                <LuLandPlot/> 
+            <HStack color={"brand"}>
+                <LuLandPlot color="brand"/> 
                 <Text fontSize={"md"} color={"brand"}>
                     {width} sqm
                 </Text>

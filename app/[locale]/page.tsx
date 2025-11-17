@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { RiArrowRightLine } from 'react-icons/ri';
 import { LuBookOpenText, LuContact, LuHandshake } from 'react-icons/lu';
 import LandBox, { LandBoxProps } from '@/components/widgets/land-box';
+import BuyTimeline from '@/components/widgets/timeline';
 
 interface Params {
     params : {
@@ -210,6 +211,17 @@ export default function IndexPage({params} : {params: Promise<{locale: string}>}
             })
           }
         </Flex>
+      </Container>
+      <Container paddingY={12} display={'flex'} justifyContent={"center"} alignItems={"center"}>
+        <VStack align={"start"} width={"50%"} paddingRight={24}>
+          <Heading color={"brand"} size={"4xl"}>{t('process_title')}</Heading>
+          <Text marginTop={8} fontSize={"xl"}>{t('description_process')}</Text>
+        </VStack>
+        <BuyTimeline/>
+      </Container>
+      <Container paddingY={24} display={'flex'} flexDirection={"column"} justifyContent={"center"} alignItems={'center'}>
+        <Heading size={"4xl"} color={"brand"}>{t('title_end')}</Heading>
+        <Text marginTop={8} width={"80%"} textAlign={"center"} fontSize={"lg"}>{t('description_end')}</Text>
       </Container>
     </>
   )

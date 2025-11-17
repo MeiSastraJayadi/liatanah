@@ -19,6 +19,20 @@
     "category_title_section" : "Lokasi Populer", 
     "category_title_1" : "Area Perkotaan", 
     "category_title_2" : "Area Tenang", 
-    "category_title_3" : "Area Wisata"
+    "category_title_3" : "Area Wisata", 
+    "process_title" : "Bagaimana Proses Kami?", 
+    "description_process" : "Liatanah bekerja dengan proses yang sederhana namun tetap profesional, sehingga Anda bisa menemukan tanah yang tepat dengan cepat dan aman.", 
+    "title_end": "Kami Siap Membantu", 
+    "description_end" : "Apakah Anda sedang mencari tanah yang cocok untuk investasi atau kebutuhan pribadi?. Hubungi kami dan dapatkan rekomendasi tanah terbaik sesuai anggaran dan kebutuhan Anda."
+  }, 
+  "Process": {
+    "title_1": "Konsultasi Awal", 
+    "description_1": "Ceritakan kebutuhan Anda: luas, lokasi, anggaran, dan tujuan pembelian.", 
+    "title_2": "Rekomendasi Listing", 
+    "description_2": "Kami akan mengirimkan pilihan tanah yang paling sesuai dengan preferensi Anda.", 
+    "title_3": "Survey Lokasi", 
+    "description_3": "Menjadwalkan kunjungan langsung ke lokasi tanah.", 
+    "title_4": "Negosiasi", 
+    "description_4": "Kami akan membantu proses nego dengan pemilik tanah hingga transaksi selesai dengan aman."
   }
 }
